@@ -1,0 +1,6 @@
+{
+  "name": "ROYAL — Haute Horlogerie",
+  "description": "Minimalist luxury e-commerce storefront for ROYAL, a Swiss haute horlogerie maison crafting tourbillon, chronograph, dress, and dive timepieces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
